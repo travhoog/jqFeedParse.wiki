@@ -1,4 +1,4 @@
-# Into
+# Intro
 
 jqFeedParse is an idea for getting RSS feed info out of a Blogging platform and into a static site using only front end technology. (Because I'm a front end guy.)
 
