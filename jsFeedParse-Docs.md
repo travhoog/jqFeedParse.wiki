@@ -21,7 +21,9 @@ jqFeedParse is an idea for getting RSS feed info out of a Blogging platform and 
 # Markup Code
 
 Insert this code where you want your feed to display...
+
 `<ul class="rss-feed" id="tag-" data-blog="http://source-url-goes-here.com"></ul>`
 
 Then at the end of the body somewhere...
+
 `<script src="../path/to/the/file/jqFeedParse.js"></script>`
